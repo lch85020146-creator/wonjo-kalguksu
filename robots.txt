@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lch85020146-creator.github.io/wonjo-kalguksu/sitemap.xml
